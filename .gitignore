@@ -1,0 +1,12 @@
+# Notes internes : la vitrine ne publie que README, ARCHITECTURE et assets
+CAPTURES.md
+
+# Le gitignore global exclut ces noms : on les réinclut ici
+!ARCHITECTURE.md
+!assets/**
+
+# Jamais publiés (10 déc. 2026) : ancienne interface (montants en dollars) et constellation de Ciel
+# (elle affiche les noms des projets de pro/, qui ne sortent jamais)
+assets/screens/ancienne-interface-2026-10-05/
+assets/screens/13-connaissance.png
+assets/screens/14-connaissance-fiche.png
